@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Force blue selection color globally */
+@layer base {
+  *::selection {
+    @apply bg-blue-500 text-white;
+  }
+  
+  *::-moz-selection {
+    @apply bg-blue-500 text-white;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Additional selection styling with !important */
+*::selection {
+  background-color: #3B82F6 !important;
+  color: #ffffff !important;
+}
+
+*::-moz-selection {
+  background-color: #3B82F6 !important;
+  color: #ffffff !important;
+}
+
+
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  background-color: #ffffff !important;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  height: 100% !important;
+  width: 100% !important;
+}
+
+/* Logo background - ensure all logos have white background */
+img[src*="logo.png"],
+img[alt*="Logo"],
+img[alt*="logo"] {
+  background-color: #ffffff !important;
+  background: #ffffff !important;
+}

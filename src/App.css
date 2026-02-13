@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+
+
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Selection styling - Force blue background for all text selection */
+*::selection {
+  background-color: #3B82F6 !important;
+  background: #3B82F6 !important;
+  color: #ffffff !important;
+}
+
+*::-moz-selection {
+  background-color: #3B82F6 !important;
+  background: #3B82F6 !important;
+  color: #ffffff !important;
+}
+
+/* Specific selection for form elements */
+input::selection,
+textarea::selection,
+select::selection,
+input[type="text"]::selection,
+input[type="email"]::selection,
+input[type="password"]::selection,
+input[type="number"]::selection,
+input[type="tel"]::selection,
+input[type="url"]::selection,
+input[type="search"]::selection {
+  background-color: #3B82F6 !important;
+  background: #3B82F6 !important;
+  color: #ffffff !important;
+}
+
+input::-moz-selection,
+textarea::-moz-selection,
+select::-moz-selection,
+input[type="text"]::-moz-selection,
+input[type="email"]::-moz-selection,
+input[type="password"]::-moz-selection,
+input[type="number"]::-moz-selection,
+input[type="tel"]::-moz-selection,
+input[type="url"]::-moz-selection,
+input[type="search"]::-moz-selection {
+  background-color: #3B82F6 !important;
+  background: #3B82F6 !important;
+  color: #ffffff !important;
+}
+
+/* Focus styles */
+*:focus {
+  outline: none;
+}
+
+*:focus-visible {
+  outline: 2px solid rgba(0, 0, 0, 0.3);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Button reset */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Input reset */
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Link reset */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Image optimization */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Logo background - ensure all logos have white background */
+img[src*="logo.png"],
+img[alt*="Logo"],
+img[alt*="logo"],
+.logo-image,
+.splash-logo,
+.dashboard-logo,
+.insights-logo,
+.buyer-login-logo,
+.seller-login-logo,
+.account-logo,
+.active-leads-logo,
+.user-type-logo,
+.sponsor-logo,
+.loading-logo img {
+  background-color: #ffffff !important;
+  background: #ffffff !important;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  html,
+  body,
+  #root {
+    background-color: #ffffff !important;
+  }
+  
+  .app {
+    background: #ffffff !important;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #2a2a2a;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #666;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #888;
+  }
+
+  ::selection {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+  }
+
+  ::-moz-selection {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Print styles */
+@media print {
+  .app {
+    background: white;
+  }
+}

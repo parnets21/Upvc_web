@@ -1,0 +1,129 @@
+.user-type-container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.user-type-overlay {
+  width: 100%;
+  max-width: 500px;
+  min-height: 100vh;
+  padding: 40px 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 60px;
+  padding-bottom: 40px;
+}
+
+.user-type-title-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 0.4;
+  justify-content: center;
+}
+
+.user-type-logo {
+  width: 200px;
+  height: 200px;
+  max-width: 70%;
+  max-height: 25vh;
+  object-fit: contain;
+  align-self: center;
+}
+
+.user-type-subtitle {
+  color: #333;
+  text-align: center;
+  letter-spacing: 0.5px;
+  font-size: 16px;
+  margin-top: 10px;
+  padding: 0 20px;
+  line-height: 22px;
+}
+
+.user-type-button-container {
+  flex: 0.5;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 0 10px;
+}
+
+.user-type-button-wrapper {
+  width: 100%;
+  max-width: 320px;
+  margin-bottom: 0;
+}
+
+.user-type-button {
+  width: 100%;
+  border-radius: 12px;
+  border: 1.2px solid;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  min-height: 90px;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.user-type-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.user-type-button:active {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.user-type-black-button {
+  background-color: #000;
+  border-color: #000;
+  color: #fff;
+}
+
+.user-type-button-icon {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.user-type-button-text {
+  color: #fff;
+  margin-bottom: 4px;
+  font-size: 18px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.user-type-button-subtext {
+  font-size: 13px;
+  color: #fff;
+  text-align: center;
+  line-height: 18px;
+  opacity: 0.9;
+}
+
+.user-type-footer {
+  display: flex;
+  align-items: center;
+  flex: 0.1;
+  justify-content: flex-end;
+  flex-direction: column;
+}
+
+.user-type-footer-text {
+  color: #888;
+  font-size: 14px;
+}
+

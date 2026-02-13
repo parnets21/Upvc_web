@@ -1,0 +1,49 @@
+.splash-screen {
+  width: 100%;
+  height: 100vh;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.splash-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.splash-logo {
+  width: 350px;
+  height: 350px;
+  object-fit: contain;
+  max-width: 80%;
+}
+
+.splash-tagline {
+  font-size: 20px;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+
+.splash-loader {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #000000;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-top: 10px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+

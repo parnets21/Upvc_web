@@ -1,0 +1,433 @@
+/* ============================================
+   MOBILE ENHANCEMENTS - UPVC Web App
+   Maintains existing color scheme:
+   - Primary: Black (#000, #1a1a1a, #2c3e50)
+   - Background: White with gradients (#fff, #f8f9fa, #e9ecef)
+   - Accent: Blue (#3B82F6)
+   - Text: Black (#000) and Gray (#666, #999)
+   ============================================ */
+
+/* ========== GLOBAL MOBILE STYLES ========== */
+@media (max-width: 768px) {
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Better touch targets */
+  button, a, input, select, textarea {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  /* Improved spacing for mobile */
+  body {
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+  }
+
+  /* Better container padding */
+  .container,
+  .content-container,
+  .page-container {
+    padding: 16px;
+    max-width: 100%;
+  }
+
+  /* Card improvements */
+  .card,
+  .card-container,
+  [class*="card"] {
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 16px;
+    padding: 20px;
+    background: #fff;
+  }
+
+  /* Button improvements */
+  button,
+  .button,
+  [class*="button"] {
+    border-radius: 12px;
+    font-weight: 600;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  button:active,
+  .button:active {
+    transform: scale(0.98);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  }
+
+  /* Input improvements */
+  input,
+  textarea,
+  select {
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-size: 16px; /* Prevents zoom on iOS */
+    border: 1.5px solid #e0e0e0;
+    transition: all 0.3s ease;
+    background: #fff;
+  }
+
+  input:focus,
+  textarea:focus,
+  select:focus {
+    border-color: #000;
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.1);
+    outline: none;
+  }
+
+  /* Typography improvements */
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.3;
+    margin-bottom: 12px;
+  }
+
+  p, span, div {
+    line-height: 1.6;
+  }
+
+  /* Section spacing */
+  section {
+    margin-bottom: 24px;
+    padding: 20px 16px;
+  }
+
+  /* Header improvements */
+  header,
+  [class*="header"] {
+    padding: 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    backdrop-filter: blur(10px);
+  }
+
+  /* Footer improvements */
+  footer,
+  [class*="footer"],
+  [class*="bottom-nav"] {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: #fff;
+    box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.1);
+    padding: 12px 16px;
+  }
+
+  /* List improvements */
+  ul, ol {
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+  }
+
+  /* Image improvements */
+  img {
+    border-radius: 12px;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Video container improvements */
+  video,
+  [class*="video"] {
+    border-radius: 16px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Modal improvements */
+  .modal,
+  [class*="modal"] {
+    border-radius: 20px 20px 0 0;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 24px 20px;
+  }
+
+  /* Form improvements */
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .form-group,
+  [class*="form-group"] {
+    margin-bottom: 20px;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #000;
+    font-size: 14px;
+  }
+
+  /* Grid improvements */
+  .grid,
+  [class*="grid"] {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: 1fr;
+  }
+
+  /* Flex improvements */
+  .flex-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  /* Spacing utilities */
+  .mb-mobile {
+    margin-bottom: 16px;
+  }
+
+  .mt-mobile {
+    margin-top: 16px;
+  }
+
+  .p-mobile {
+    padding: 16px;
+  }
+
+  .px-mobile {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .py-mobile {
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+}
+
+/* ========== SMALL MOBILE (480px and below) ========== */
+@media (max-width: 480px) {
+  /* Even tighter spacing */
+  .container,
+  .content-container,
+  .page-container {
+    padding: 12px;
+  }
+
+  section {
+    padding: 16px 12px;
+    margin-bottom: 20px;
+  }
+
+  .card,
+  .card-container,
+  [class*="card"] {
+    padding: 16px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+  }
+
+  header,
+  [class*="header"] {
+    padding: 12px;
+  }
+
+  /* Smaller fonts for very small screens */
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+
+  p, span, div {
+    font-size: 14px;
+  }
+
+  button,
+  .button {
+    padding: 14px 20px;
+    font-size: 14px;
+  }
+
+  input,
+  textarea,
+  select {
+    padding: 12px 14px;
+    font-size: 16px;
+  }
+}
+
+/* ========== TABLET (769px - 1024px) ========== */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .container,
+  .content-container {
+    padding: 24px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ========== TOUCH DEVICE ENHANCEMENTS ========== */
+@media (hover: none) and (pointer: coarse) {
+  /* Better touch feedback */
+  button,
+  a,
+  [class*="button"],
+  [class*="card"],
+  [class*="item"] {
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+  }
+
+  button:active,
+  a:active {
+    opacity: 0.8;
+    transform: scale(0.97);
+  }
+
+  /* Remove hover effects on touch devices */
+  *:hover {
+    transform: none;
+  }
+}
+
+/* ========== SAFE AREA SUPPORT (iOS) ========== */
+@supports (padding: max(0px)) {
+  .safe-area-top {
+    padding-top: max(16px, env(safe-area-inset-top));
+  }
+
+  .safe-area-bottom {
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+  }
+
+  .safe-area-left {
+    padding-left: max(16px, env(safe-area-inset-left));
+  }
+
+  .safe-area-right {
+    padding-right: max(16px, env(safe-area-inset-right));
+  }
+
+  footer,
+  [class*="bottom-nav"] {
+    padding-bottom: max(12px, env(safe-area-inset-bottom));
+  }
+}
+
+/* ========== LOADING STATES ========== */
+@media (max-width: 768px) {
+  .loading,
+  [class*="loading"] {
+    padding: 40px 20px;
+  }
+
+  .spinner {
+    width: 40px;
+    height: 40px;
+    border-width: 3px;
+  }
+}
+
+/* ========== SCROLLBAR MOBILE ========== */
+@media (max-width: 768px) {
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 2px;
+  }
+}
+
+/* ========== ANIMATION IMPROVEMENTS ========== */
+@media (max-width: 768px) {
+  @keyframes slideUp {
+    from {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .fade-in {
+    animation: fadeIn 0.3s ease-in;
+  }
+
+  .slide-up {
+    animation: slideUp 0.4s ease-out;
+  }
+}
+
+/* ========== ACCESSIBILITY ========== */
+@media (max-width: 768px) {
+  /* Better focus indicators */
+  *:focus-visible {
+    outline: 3px solid #3B82F6;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* High contrast mode support */
+  @media (prefers-contrast: high) {
+    button,
+    .button {
+      border: 2px solid #000;
+    }
+
+    input,
+    textarea,
+    select {
+      border: 2px solid #000;
+    }
+  }
+
+  /* Reduced motion support */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+
